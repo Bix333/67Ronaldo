@@ -1,0 +1,6 @@
+Project1/Debug/*
+*.sln
+*.vcxproj
+*.filters
+*.user
+Project1/.vs/*
